@@ -33,7 +33,7 @@ export default function AboutPage() {
           <div className="space-y-6">
             <div className="relative aspect-[3/4] overflow-hidden">
               <Image
-                src="/prolog_1200.jpg"
+                src="/profile-studio.webp"
                 alt="Alisa Scetinina portrait"
                 fill
                 sizes="(min-width: 768px) 50vw, 100vw"
