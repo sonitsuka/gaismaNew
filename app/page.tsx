@@ -201,9 +201,9 @@ export default function Home() {
         GAISMA - Alisa Scetinina, musician, composer and performer
       </h1>
       <AnnouncementBar 
-        message="New Single — Truth"
+        message="New Single — Vitamin G"
         releaseDate=""
-        preSaveHref="https://lnk.to/GaismaAndHounah_Truth_EP"
+        preSaveHref="https://release.landr.com/059442085922"
         showPreSave={true}
         ctaText="Listen now"
       />
