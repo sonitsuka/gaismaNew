@@ -7,9 +7,9 @@ import type { Metadata } from "next"
 export const metadata: Metadata = {
   title: "Music — Albums, EPs and DJ Sets",
   description:
-    "Albums, EPs and DJ sets by GAISMA — Alisa Scetinina. Empathy 2.0, Dumped In Paris, Motherland, Mirrors Of The Cosmic Cinema and the SCETI side project.",
+    "Albums, EPs and DJ sets by GAISMA — Alisa Scetinina. Truth with Hounah, Empathy 2.0, Dumped In Paris, Motherland, Mirrors Of The Cosmic Cinema and the SCETI side project.",
   alternates: { canonical: "/music" },
-  openGraph: { title: "Music — Albums, EPs and DJ Sets | GAISMA", description: "Albums, EPs and DJ sets by GAISMA — Alisa Scetinina. Empathy 2.0, Dumped In Paris, Motherland, Mirrors Of The Cosmic Cinema and the SCETI side project.", url: "/music" },
+  openGraph: { title: "Music — Albums, EPs and DJ Sets | GAISMA", description: "Albums, EPs and DJ sets by GAISMA — Alisa Scetinina. Truth with Hounah, Empathy 2.0, Dumped In Paris, Motherland, Mirrors Of The Cosmic Cinema and the SCETI side project.", url: "/music" },
 }
 
 export default function MusicPage() {
@@ -18,6 +18,14 @@ export default function MusicPage() {
       category: "Album & EP",
       name: "GAISMA",
       items: [
+        {
+          // Newest first. Also on the home page's Latest Releases strip; the
+          // cover is the one from the MP3's ID3 tags (Feines Tier FT079).
+          title: "Truth — Hounah x Gaisma",
+          image: "/hounah-gaisma-truth.webp",
+          href: "https://lnk.to/GaismaAndHounah_Truth_EP",
+          alt: "Truth — Hounah x Gaisma",
+        },
         {
           title: "Empathy 2.0",
           // Web version of "Empathy 2.0 - Album Cover - Final V3.png": that original is
