@@ -7,9 +7,9 @@ import type { Metadata } from "next"
 export const metadata: Metadata = {
   title: "Music — Albums, EPs and DJ Sets",
   description:
-    "Albums, EPs and DJ sets by GAISMA — Alisa Scetinina. Truth with Hounah, Empathy 2.0, Dumped In Paris, Motherland, Mirrors Of The Cosmic Cinema and the SCETI side project.",
+    "Albums, EPs and DJ sets by GAISMA — Alisa Scetinina. Vitamin G, Truth with Hounah, Empathy 2.0, Dumped In Paris, Motherland, Mirrors Of The Cosmic Cinema and the SCETI side project.",
   alternates: { canonical: "/music" },
-  openGraph: { title: "Music — Albums, EPs and DJ Sets | GAISMA", description: "Albums, EPs and DJ sets by GAISMA — Alisa Scetinina. Truth with Hounah, Empathy 2.0, Dumped In Paris, Motherland, Mirrors Of The Cosmic Cinema and the SCETI side project.", url: "/music" },
+  openGraph: { title: "Music — Albums, EPs and DJ Sets | GAISMA", description: "Albums, EPs and DJ sets by GAISMA — Alisa Scetinina. Vitamin G, Truth with Hounah, Empathy 2.0, Dumped In Paris, Motherland, Mirrors Of The Cosmic Cinema and the SCETI side project.", url: "/music" },
 }
 
 export default function MusicPage() {
@@ -18,6 +18,13 @@ export default function MusicPage() {
       category: "Album & EP",
       name: "GAISMA",
       items: [
+        {
+          // Newest first.
+          title: "Vitamin G",
+          image: "/vitamin-g.webp",
+          href: "https://release.landr.com/059442085922",
+          alt: "Vitamin G",
+        },
         {
           // Newest first. Also on the home page's Latest Releases strip; the
           // cover is the one from the MP3's ID3 tags (Feines Tier FT079).
