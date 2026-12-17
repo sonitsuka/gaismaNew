@@ -68,7 +68,7 @@ export default function MusicPage() {
         },
         {
           title: "Not My Cup Of Tea",
-          image: "notMyCupOfTea.jpeg",
+          image: "/notMyCupOfTea.jpeg",
           href: "https://open.spotify.com/intl-de/album/0c3Bd93SHLw5vlVhrHN26P",
           alt: "Not My Cup Of Tea",
         },

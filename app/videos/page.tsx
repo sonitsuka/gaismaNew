@@ -33,7 +33,7 @@ export default function VideosPage() {
 
       <div className="container mx-auto px-4 sm:px-6 md:px-8 py-6 md:py-12">
         {/* Music Video GAISMA */}
-        <div className="mb-16">
+        <div className="mb-16" id="music-video-gaisma">
           <h2 className="text-xl sm:text-2xl md:text-3xl font-semibold mb-6 text-white relative inline-block">
             Music Video <span className="text-white">GAISMA</span>
             <span className="absolute -bottom-2 left-0 w-full h-px bg-gradient-to-r from-white/50 to-transparent"></span>
