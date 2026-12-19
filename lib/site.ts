@@ -39,6 +39,7 @@ export const ROUTES = [
   "/modeling",
   "/curation",
   "/press",
+  "/press-kit",
   "/about",
   "/contact",
   "/imprint",
