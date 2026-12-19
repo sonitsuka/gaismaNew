@@ -157,15 +157,8 @@ export default function SideNavigation() {
     { name: "Performance", path: "/performance", color: "#C62702", icon: CurtainsIcon }, // deep red 8
     { name: "Modeling", path: "/modeling", color: "#C62702", icon: CameraIcon }, // orange 22
     { name: "Curation", path: "/curation", color: "#C62702", icon: Palette }, // warm yellow 42
-    {
-      name: "Press",
-      color: "#C62702",
-      icon: Newspaper,
-      children: [
-        { name: "Interviews & Press", path: "/press", icon: Newspaper },
-        { name: "Press Kit", path: "/press-kit", icon: Download },
-      ],
-    },
+    { name: "Press", path: "/press", color: "#C62702", icon: Newspaper }, // blue 220
+    { name: "Press Kit", path: "/press-kit", color: "#C62702", icon: Download },
     { name: "Contact", path: "/contact", color: "#C62702", icon: Mail }, // teal 175
   ]
 

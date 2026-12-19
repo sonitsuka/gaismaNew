@@ -145,7 +145,14 @@ export default function Footer() {
           <div className="flex flex-wrap items-center justify-center md:justify-end gap-x-2 gap-y-1 text-xs text-white/60 w-full md:w-auto">
           {/* Taken from the build, so a deploy keeps it current instead of it
               quietly going stale the way the hardcoded 2025 did. */}
-          <p>GAISMA &copy; {new Date().getFullYear()}</p>
+            <Link
+              href="/press-kit"
+              className="label text-[0.625rem] border border-white/30 px-2.5 py-1 text-white/85 hover:bg-white hover:text-black hover:border-white transition-colors"
+            >
+              Press Kit
+            </Link>
+            <span className="text-white/40">|</span>
+            <p>GAISMA &copy; {new Date().getFullYear()}</p>
             <span className="text-white/40">|</span>
             <Link href="/imprint" className="hover:text-white transition-colors">
             Impressum

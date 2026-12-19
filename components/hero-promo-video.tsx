@@ -40,12 +40,22 @@ export default function VideoHero({
                 {description}
               </p>
 
-              <Link
-                href={buttonLink}
-                className="label mt-7 md:mt-8 inline-block border border-ink/70 px-7 py-3 text-ink hover:bg-ink hover:text-black transition-colors"
-              >
-                {buttonText}
-              </Link>
+              {/* Two routes out of the hero: one for listeners, one for the
+                  promoters and bookers who should not have to go hunting. */}
+              <div className="mt-7 md:mt-8 flex flex-wrap gap-4">
+                <Link
+                  href={buttonLink}
+                  className="label inline-block border border-ink/70 px-7 py-3 text-ink hover:bg-ink hover:text-black transition-colors"
+                >
+                  {buttonText}
+                </Link>
+                <Link
+                  href="/press-kit"
+                  className="label inline-block border border-ink/30 px-7 py-3 text-ink/75 hover:text-ink hover:border-ink/70 transition-colors"
+                >
+                  Press Kit
+                </Link>
+              </div>
             </div>
           </div>
         </div>

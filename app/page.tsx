@@ -422,6 +422,52 @@ export default function Home() {
           </div>
         </div>
 
+        {/* Press kit. The deck is Akira Ishino's design, so the cover is shown
+            whole rather than cropped into a background. */}
+        <section className="py-14 md:py-16 border-t border-ink/15">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+            <div>
+              <p className="label text-ink/55">For promoters, bookers and press</p>
+              <h2 className="display text-4xl sm:text-5xl md:text-6xl text-ink mt-4">
+                Artist Deck
+              </h2>
+              <p className="mt-5 max-w-lg text-sm sm:text-base text-ink/75 leading-relaxed">
+                Biography, creative practice and key moments — read the deck here, or
+                take it away as a PDF.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-4">
+                <Link
+                  href="/press-kit"
+                  className="label border border-ink/50 px-5 py-2.5 text-ink hover:bg-ink hover:text-black transition-colors inline-block"
+                >
+                  View press kit
+                </Link>
+                <a
+                  href="/gaisma-press-kit.pdf"
+                  download
+                  className="label inline-flex items-center gap-3 border border-ink/20 px-5 py-2.5 text-ink/70 hover:text-ink hover:border-ink/50 transition-colors"
+                >
+                  <Download className="h-3.5 w-3.5" />
+                  Download PDF
+                </a>
+              </div>
+            </div>
+
+            <Link
+              href="/press-kit"
+              className="group relative block aspect-[16/9] overflow-hidden border border-ink/10 hover:border-ink/35 transition-colors"
+            >
+              <Image
+                src="/deck-slide-1.webp"
+                alt="Cover of the GAISMA artist deck"
+                fill
+                sizes="(min-width: 1024px) 50vw, 100vw"
+                className="object-contain"
+              />
+            </Link>
+          </div>
+        </section>
+
         {upcomingShows.length > 0 && (
           <div>
             <SectionHeading>Upcoming Shows</SectionHeading>
@@ -479,51 +525,6 @@ Alisa has since traveled the world, exploring and learning diverse methods for h
         </div>
       </div>
 
-      {/* Press kit. The deck is Akira Ishino's design, so the cover is shown
-          whole rather than cropped into a background. */}
-      <section className="px-8 md:px-16 py-16 md:py-20 border-t border-ink/15">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-          <div>
-            <p className="label text-ink/55">For promoters, bookers and press</p>
-            <h2 className="display text-4xl sm:text-5xl md:text-6xl text-ink mt-4">
-              Artist Deck
-            </h2>
-            <p className="mt-5 max-w-lg text-sm sm:text-base text-ink/75 leading-relaxed">
-              Biography, creative practice and key moments — read the deck here, or
-              take it away as a PDF.
-            </p>
-            <div className="mt-8 flex flex-wrap gap-4">
-              <Link
-                href="/press-kit"
-                className="label border border-ink/50 px-5 py-2.5 text-ink hover:bg-ink hover:text-black transition-colors inline-block"
-              >
-                View press kit
-              </Link>
-              <a
-                href="/gaisma-press-kit.pdf"
-                download
-                className="label inline-flex items-center gap-3 border border-ink/20 px-5 py-2.5 text-ink/70 hover:text-ink hover:border-ink/50 transition-colors"
-              >
-                <Download className="h-3.5 w-3.5" />
-                Download PDF
-              </a>
-            </div>
-          </div>
-
-          <Link
-            href="/press-kit"
-            className="group relative block aspect-[16/9] overflow-hidden border border-ink/10 hover:border-ink/35 transition-colors"
-          >
-            <Image
-              src="/deck-slide-1.webp"
-              alt="Cover of the GAISMA artist deck"
-              fill
-              sizes="(min-width: 1024px) 50vw, 100vw"
-              className="object-contain"
-            />
-          </Link>
-        </div>
-      </section>
     </div>
   )
 }
