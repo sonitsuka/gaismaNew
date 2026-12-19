@@ -30,7 +30,7 @@ export default function VideoHero({
           photograph and no words at all; it now stacks instead. */}
       {showTitleOverlay && (
         <div className="absolute inset-x-0 bottom-0 z-30 px-6 pb-10 md:px-16 md:pb-16">
-          <div className="flex items-end justify-between gap-8 border-t border-ink/20 pt-6 md:pt-8">
+          <div className="flex items-end justify-between gap-8">
             <div className="max-w-3xl">
               <p className="label text-ink/60 mb-3 md:mb-4">Alisa Scetinina</p>
               <p className="display text-[3.25rem] leading-[0.88] sm:text-7xl md:text-8xl lg:text-9xl text-ink">
@@ -40,20 +40,12 @@ export default function VideoHero({
                 {description}
               </p>
 
-              {/* Two routes out of the hero: one for listeners, one for the
-                  promoters and bookers who should not have to go hunting. */}
-              <div className="mt-7 md:mt-8 flex flex-wrap gap-4">
+              <div className="mt-7 md:mt-8">
                 <Link
                   href={buttonLink}
                   className="label inline-block border border-ink/70 px-7 py-3 text-ink hover:bg-ink hover:text-black transition-colors"
                 >
                   {buttonText}
-                </Link>
-                <Link
-                  href="/press-kit"
-                  className="label inline-block border border-ink/30 px-7 py-3 text-ink/75 hover:text-ink hover:border-ink/70 transition-colors"
-                >
-                  Press Kit
                 </Link>
               </div>
             </div>
