@@ -70,7 +70,7 @@ export default function VideoPreviewCard({
 
   return (
     <div
-      className="bg-gray-900/50 rounded-lg overflow-hidden border border-gray-800 hover:border-white/30 transition-colors max-w-md w-full mx-auto"
+      className="group/card overflow-hidden border border-ink/15 hover:border-ink/40 transition-colors max-w-md w-full mx-auto"
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
     >
@@ -108,29 +108,29 @@ export default function VideoPreviewCard({
           {/* For other video sources or fallback */}
           {isHovering && !isYouTube && !isVimeo && (
             <div className="absolute inset-0 flex items-center justify-center bg-black">
-              <p className="text-white">Preview not available</p>
+              <p className="label text-ink/60">Preview not available</p>
             </div>
           )}
 
-          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent opacity-70 group-hover:opacity-40 transition-opacity"></div>
+          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
 
           {/* Play button overlay */}
           <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-            <div className="w-12 h-12 sm:w-16 sm:h-16 rounded-full bg-black/70 border border-white flex items-center justify-center shadow-[0_0_15px_rgba(255,255,255,0.5)]">
-              <Play className="w-6 h-6 sm:w-8 sm:h-8 text-white fill-white" />
+            <div className="w-12 h-12 sm:w-16 sm:h-16 rounded-full bg-black/70 border border-ink flex items-center justify-center">
+              <Play className="w-6 h-6 sm:w-8 sm:h-8 text-ink fill-ink" />
             </div>
           </div>
         </div>
       </a>
 
-      <div className="p-4">
+      <div className="p-4 pt-3">
         <a href={url} target="_blank" rel="noopener noreferrer" className="group/title" {...externalAttr}>
-          <h3 className="text-lg sm:text-xl font-bold mb-2 group-hover/title:text-white/70 flex items-center">
+          <h3 className="label text-ink/85 mb-2 group-hover/title:text-ink transition-colors flex items-center">
             {title}
-            <ExternalLink className="ml-2 h-4 w-4 text-white/70 opacity-70" />
+            <ExternalLink className="ml-2 h-3 w-3 text-ink/50 shrink-0" />
           </h3>
         </a>
-        <div className="text-xs sm:text-sm text-gray-400 whitespace-pre-line">{credits}</div>
+        <div className="text-xs sm:text-sm text-ink/50 whitespace-pre-line leading-relaxed">{credits}</div>
       </div>
     </div>
   )

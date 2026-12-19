@@ -80,7 +80,7 @@ export default function MasonryGallery({ photos }: { photos: GalleryPhoto[] }) {
                   type="button"
                   onClick={() => setLightbox(index)}
                   aria-label={`Open ${photo.alt}`}
-                  className="group relative block w-full overflow-hidden rounded-lg border border-white/10 hover:border-white/40 transition-colors"
+                  className="group relative block w-full overflow-hidden border border-ink/15 hover:border-ink/40 transition-colors"
                 >
                   <Image
                     src={photo.src}

@@ -1,6 +1,6 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { Inter } from "next/font/google"
+import { Inter, Inter_Tight } from "next/font/google"
 import "./globals.css"
 import SideNavigation from "@/components/side-navigation"
 import Footer from "@/components/footer"
@@ -14,7 +14,18 @@ import {
   PROFILES,
 } from "@/lib/site"
 
-const inter = Inter({ subsets: ["latin"] })
+const inter = Inter({ subsets: ["latin"], variable: "--font-body" })
+
+/**
+ * Display face for headings. The artist deck is set in a tight grotesque, and
+ * plain Inter is too wide at large sizes to read the same way; Inter Tight at
+ * negative tracking is the closest match that still pairs with the body text.
+ */
+const interTight = Inter_Tight({
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  variable: "--font-display",
+})
 
 /**
  * Tells Google this site belongs to the artist GAISMA, and that the same artist
@@ -95,7 +106,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={`${inter.className} bg-black text-white min-h-screen`}>
+      <body className={`${inter.variable} ${interTight.variable} ${inter.className} bg-black text-ink min-h-screen`}>
         {/* Side Navigation (ends above the footer) */}
         <SideNavigation />
         

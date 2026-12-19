@@ -3,9 +3,36 @@
 @tailwind utilities;
 
 :root {
-  --foreground-rgb: 255, 255, 255;
+  --foreground-rgb: 237, 237, 237;
   --background-start-rgb: 0, 0, 0;
   --background-end-rgb: 0, 0, 0;
+  --warm: #C62702;
+  --cool: #0086B4;
+}
+
+/* Display type, after the artist deck: tight, set large, optical sizing on.
+   Used through the .display utility and the SectionHeading component. */
+.display {
+  font-family: var(--font-display), "Helvetica Neue", Arial, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 0.92;
+  text-transform: uppercase;
+  font-feature-settings: "ss01";
+}
+
+/* The deck's small caps labels — the "ALBUM" / "LIVE" column on Key Moments. */
+.label {
+  font-family: var(--font-display), "Helvetica Neue", Arial, sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.6875rem;
+}
+
+::selection {
+  background: var(--warm);
+  color: #fff;
 }
 
 body {
@@ -29,12 +56,12 @@ html {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(128, 90, 213, 0.5);
-  border-radius: 4px;
+  background: rgba(237, 237, 237, 0.25);
+  border-radius: 0;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(128, 90, 213, 0.8);
+  background: rgba(237, 237, 237, 0.45);
 }
 
 /* Hide scrollbar for Chrome, Safari and Opera */

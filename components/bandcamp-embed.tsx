@@ -49,7 +49,7 @@ export default function BandcampEmbed({
         href={url}
         target="_blank"
         rel="noreferrer"
-        className="group flex items-center justify-between gap-4 bg-white/5 border border-white/10 hover:border-white/40 rounded-lg px-5 py-4 transition-colors duration-300"
+        className="group flex items-center justify-between gap-4 border border-ink/15 hover:border-ink/40 px-5 py-4 transition-colors"
       >
         <span className="min-w-0">
           <span className="block text-sm sm:text-base font-semibold text-white truncate">{title}</span>
@@ -83,7 +83,7 @@ export default function BandcampEmbed({
           on a slow load — a bare iframe paints the browser's white default first. */}
       <div
         style={{ height: height ?? (tracklist ? 472 : 120) }}
-        className="w-full bg-black/40 border border-white/10 rounded-lg overflow-hidden"
+        className="w-full bg-black/40 border border-ink/15 overflow-hidden"
       >
         <iframe
           src={`${src}/`}

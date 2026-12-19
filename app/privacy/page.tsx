@@ -12,14 +12,14 @@ export default function PrivacyPage() {
         <div className="container mx-auto px-4 space-y-10">
           {/* English section */}
           <section>
-            <h1 className="text-2xl font-semibold mb-4">Privacy Policy</h1>
+            <h1 className="display text-4xl sm:text-5xl md:text-6xl text-ink mb-8">Privacy Policy</h1>
   
-            <h2 className="text-lg font-semibold mt-4 mb-2">1. Controller</h2>
+            <h2 className="label text-ink/70 mt-7 mb-2">1. Controller</h2>
             <p>Alisa Scetinina </p>
             <p>Eisenbahnstrasse 22 70372 Stuttgart Germany</p>
             <p className="mt-2">E-mail: Alisascetinina@gmail.com</p>
   
-            <h2 className="text-lg font-semibold mt-6 mb-2">2. Server log files</h2>
+            <h2 className="label text-ink/70 mt-7 mb-2">2. Server log files</h2>
             <p className="text-sm leading-relaxed">
               When you visit this website, your browser automatically sends information to the server.
               The following data may be stored in server log files.
@@ -38,7 +38,7 @@ export default function PrivacyPage() {
               only as long as necessary for these purposes and is then deleted or anonymised.
             </p>
   
-            <h2 className="text-lg font-semibold mt-6 mb-2">3. Contact by e mail</h2>
+            <h2 className="label text-ink/70 mt-7 mb-2">3. Contact by e mail</h2>
             <p className="text-sm leading-relaxed">
               If you contact me by e mail, I process the data you provide for example your name, e mail
               address and message in order to handle your request and any follow up questions.
@@ -50,14 +50,14 @@ export default function PrivacyPage() {
               legal retention periods.
             </p>
   
-            <h2 className="text-lg font-semibold mt-6 mb-2">4. Cookies, analytics and tracking</h2>
+            <h2 className="label text-ink/70 mt-7 mb-2">4. Cookies, analytics and tracking</h2>
             <p className="text-sm leading-relaxed">
               This website does not use cookies for analytics, marketing or tracking. No web analytics
               tools such as Google Analytics or Matomo are used. No profiling or automated
               decision making takes place.
             </p>
   
-            <h2 className="text-lg font-semibold mt-6 mb-2">5. External links</h2>
+            <h2 className="label text-ink/70 mt-7 mb-2">5. External links</h2>
             <p className="text-sm leading-relaxed">
               This website contains links to external websites and services for example music and
               video platforms. When you click such a link, you leave this website. The data processing
@@ -65,7 +65,7 @@ export default function PrivacyPage() {
               governed by their own privacy policies.
             </p>
   
-            <h2 className="text-lg font-semibold mt-6 mb-2">6. Your rights</h2>
+            <h2 className="label text-ink/70 mt-7 mb-2">6. Your rights</h2>
             <p className="text-sm leading-relaxed">
               You have the rights granted by the GDPR, in particular the right of access, rectification,
               erasure, restriction of processing, data portability and the right to object to
@@ -74,7 +74,7 @@ export default function PrivacyPage() {
               protection supervisory authority.
             </p>
   
-            <h2 className="text-lg font-semibold mt-6 mb-2">
+            <h2 className="label text-ink/70 mt-7 mb-2">
               7. Changes to this Privacy Policy
             </h2>
             <p className="text-sm leading-relaxed">
@@ -85,7 +85,7 @@ export default function PrivacyPage() {
   
           {/* German section */}
           <section>
-            <h2 className="text-2xl font-semibold mb-4">Datenschutzerklaerung Deutsch</h2>
+            <h2 className="display text-2xl sm:text-3xl text-ink/90 mt-14 mb-5">Datenschutzerklaerung Deutsch</h2>
   
             <h3 className="text-lg font-semibold mt-2 mb-2">1. Verantwortliche Person</h3>
             <p>Alisa Scetinina </p>

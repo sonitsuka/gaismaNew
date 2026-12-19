@@ -2,6 +2,7 @@ import Image from "next/image"
 import { Play } from "lucide-react"
 import PageBackground from "@/components/ui/pageBackground"
 import type { Metadata } from "next"
+import SectionHeading from "@/components/section-heading"
 
 export const metadata: Metadata = {
   title: "Videos",
@@ -19,13 +20,13 @@ export default function VideosPage() {
       <div className="relative w-full h-48 sm:h-48 md:h-64 overflow-hidden">
         <div className="absolute inset-0 flex items-center z-30">
           <div className="container mx-auto px-4 md:px-8">
-            <h1 className="text-3xl md:text-6xl font-bold text-white">
-              <span className="text-white">Videos</span>
+            <h1 className="display text-[2.75rem] sm:text-6xl md:text-7xl lg:text-8xl text-ink">
+              Videos
             </h1>
-            <div className="mt-4 flex flex-wrap gap-4 text-white/70 text-sm md:text-base">
-              <a href="#music-video-gaisma" className="hover:text-white/70 underline underline-offset-2">Music Video GAISMA</a>
-              <a href="#live" className="hover:text-white/70 underline underline-offset-2">Live</a>
-              <a href="#radio-live" className="hover:text-white/70 underline underline-offset-2">Radio Live</a>
+            <div className="mt-6 flex flex-wrap gap-x-7 gap-y-3">
+              <a href="#music-video-gaisma" className="label text-ink/55 hover:text-warm transition-colors">Music Video GAISMA</a>
+              <a href="#live" className="label text-ink/55 hover:text-warm transition-colors">Live</a>
+              <a href="#radio-live" className="label text-ink/55 hover:text-warm transition-colors">Radio Live</a>
             </div>
           </div>
         </div>
@@ -34,10 +35,7 @@ export default function VideosPage() {
       <div className="container mx-auto px-4 sm:px-6 md:px-8 py-6 md:py-12">
         {/* Music Video GAISMA */}
         <div className="mb-16" id="music-video-gaisma">
-          <h2 className="text-xl sm:text-2xl md:text-3xl font-semibold mb-6 text-white relative inline-block">
-            Music Video <span className="text-white">GAISMA</span>
-            <span className="absolute -bottom-2 left-0 w-full h-px bg-gradient-to-r from-white/50 to-transparent"></span>
-          </h2>
+          <SectionHeading>Music Video GAISMA</SectionHeading>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <a href="https://www.youtube.com/watch?v=V6izyti8L5o" target="_blank" className="group" rel="noreferrer">
@@ -47,18 +45,18 @@ export default function VideosPage() {
                   alt="Yin Yang"
                   width={640}
                   height={360}
-                  className="object-cover h-full w-full transition-all duration-500"
+                  className="object-cover h-full w-full transition-transform duration-700 group-hover:scale-[1.03]"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-100 group-hover:opacity-50 transition-opacity duration-300"></div>
-                <div className="absolute inset-0 border border-white/0 group-hover:border-white/100 transition-all duration-300 group-hover:shadow-[0_0_15px_rgba(255,255,255,0.3)] pointer-events-none"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent"></div>
+                <div className="absolute inset-0 border border-ink/0 group-hover:border-ink/70 transition-colors duration-300 pointer-events-none"></div>
                 <div className="absolute inset-0 flex flex-col justify-end p-4">
-                  <h3 className="font-bold text-white group-hover:text-white transition-colors">
+                  <h3 className="label text-ink">
                     Yin Yang
                   </h3>
                 </div>
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <div className="w-12 h-12 rounded-full bg-black/70 border border-white flex items-center justify-center shadow-[0_0_15px_rgba(255,255,255,0.5)]">
-                    <Play className="w-6 h-6 text-white fill-white" />
+                  <div className="w-12 h-12 rounded-full bg-black/70 border border-ink flex items-center justify-center">
+                    <Play className="w-6 h-6 text-ink fill-ink" />
                   </div>
                 </div>
               </div>
@@ -70,18 +68,18 @@ export default function VideosPage() {
                   alt="Ca$hback"
                   width={640}
                   height={360}
-                  className="object-cover h-full w-full transition-all duration-500"
+                  className="object-cover h-full w-full transition-transform duration-700 group-hover:scale-[1.03]"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-100 group-hover:opacity-50 transition-opacity duration-300"></div>
-                <div className="absolute inset-0 border border-white/0 group-hover:border-white/100 transition-all duration-300 group-hover:shadow-[0_0_15px_rgba(255,255,255,0.3)] pointer-events-none"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent"></div>
+                <div className="absolute inset-0 border border-ink/0 group-hover:border-ink/70 transition-colors duration-300 pointer-events-none"></div>
                 <div className="absolute inset-0 flex flex-col justify-end p-4">
-                  <h3 className="font-bold text-white group-hover:text-white transition-colors">
+                  <h3 className="label text-ink">
                   Ca$hback
                   </h3>
                 </div>
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <div className="w-12 h-12 rounded-full bg-black/70 border border-white flex items-center justify-center shadow-[0_0_15px_rgba(255,255,255,0.5)]">
-                    <Play className="w-6 h-6 text-white fill-white" />
+                  <div className="w-12 h-12 rounded-full bg-black/70 border border-ink flex items-center justify-center">
+                    <Play className="w-6 h-6 text-ink fill-ink" />
                   </div>
                 </div>
               </div>
@@ -93,18 +91,18 @@ export default function VideosPage() {
                   alt="White Shirt (prod. by Dexter)"
                   width={640}
                   height={360}
-                  className="object-cover h-full w-full transition-all duration-500"
+                  className="object-cover h-full w-full transition-transform duration-700 group-hover:scale-[1.03]"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-100 group-hover:opacity-50 transition-opacity duration-300"></div>
-                <div className="absolute inset-0 border border-white/0 group-hover:border-white/100 transition-all duration-300 group-hover:shadow-[0_0_15px_rgba(255,255,255,0.3)] pointer-events-none"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent"></div>
+                <div className="absolute inset-0 border border-ink/0 group-hover:border-ink/70 transition-colors duration-300 pointer-events-none"></div>
                 <div className="absolute inset-0 flex flex-col justify-end p-4">
-                  <h3 className="font-bold text-white group-hover:text-white transition-colors">
+                  <h3 className="label text-ink">
                     White Shirt (prod. by Dexter)
                   </h3>
                 </div>
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <div className="w-12 h-12 rounded-full bg-black/70 border border-white flex items-center justify-center shadow-[0_0_15px_rgba(255,255,255,0.5)]">
-                    <Play className="w-6 h-6 text-white fill-white" />
+                  <div className="w-12 h-12 rounded-full bg-black/70 border border-ink flex items-center justify-center">
+                    <Play className="w-6 h-6 text-ink fill-ink" />
                   </div>
                 </div>
               </div>
@@ -117,16 +115,16 @@ export default function VideosPage() {
                   alt="Sunny Side Up"
                   width={640}
                   height={360}
-                  className="object-cover h-full w-full transition-all duration-500"
+                  className="object-cover h-full w-full transition-transform duration-700 group-hover:scale-[1.03]"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-100 group-hover:opacity-50 transition-opacity duration-300"></div>
-                <div className="absolute inset-0 border border-white/0 group-hover:border-white/100 transition-all duration-300 group-hover:shadow-[0_0_15px_rgba(255,255,255,0.3)] pointer-events-none"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent"></div>
+                <div className="absolute inset-0 border border-ink/0 group-hover:border-ink/70 transition-colors duration-300 pointer-events-none"></div>
                 <div className="absolute inset-0 flex flex-col justify-end p-4">
-                  <h3 className="font-bold text-white group-hover:text-white transition-colors">Sunny Side Up</h3>
+                  <h3 className="label text-ink">Sunny Side Up</h3>
                 </div>
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <div className="w-12 h-12 rounded-full bg-black/70 border border-white flex items-center justify-center shadow-[0_0_15px_rgba(255,255,255,0.5)]">
-                    <Play className="w-6 h-6 text-white fill-white" />
+                  <div className="w-12 h-12 rounded-full bg-black/70 border border-ink flex items-center justify-center">
+                    <Play className="w-6 h-6 text-ink fill-ink" />
                   </div>
                 </div>
               </div>
@@ -139,16 +137,16 @@ export default function VideosPage() {
                   alt="Catnip"
                   width={640}
                   height={360}
-                  className="object-cover h-full w-full transition-all duration-500"
+                  className="object-cover h-full w-full transition-transform duration-700 group-hover:scale-[1.03]"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-100 group-hover:opacity-50 transition-opacity duration-300"></div>
-                <div className="absolute inset-0 border border-white/0 group-hover:border-white/100 transition-all duration-300 group-hover:shadow-[0_0_15px_rgba(255,255,255,0.3)] pointer-events-none"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent"></div>
+                <div className="absolute inset-0 border border-ink/0 group-hover:border-ink/70 transition-colors duration-300 pointer-events-none"></div>
                 <div className="absolute inset-0 flex flex-col justify-end p-4">
-                  <h3 className="font-bold text-white group-hover:text-white transition-colors">Catnip</h3>
+                  <h3 className="label text-ink">Catnip</h3>
                 </div>
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <div className="w-12 h-12 rounded-full bg-black/70 border border-white flex items-center justify-center shadow-[0_0_15px_rgba(255,255,255,0.5)]">
-                    <Play className="w-6 h-6 text-white fill-white" />
+                  <div className="w-12 h-12 rounded-full bg-black/70 border border-ink flex items-center justify-center">
+                    <Play className="w-6 h-6 text-ink fill-ink" />
                   </div>
                 </div>
               </div>
@@ -161,16 +159,16 @@ export default function VideosPage() {
                   alt="Monarchy"
                   width={640}
                   height={360}
-                  className="object-cover h-full w-full transition-all duration-500"
+                  className="object-cover h-full w-full transition-transform duration-700 group-hover:scale-[1.03]"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-100 group-hover:opacity-50 transition-opacity duration-300"></div>
-                <div className="absolute inset-0 border border-white/0 group-hover:border-white/100 transition-all duration-300 group-hover:shadow-[0_0_15px_rgba(255,255,255,0.3)] pointer-events-none"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent"></div>
+                <div className="absolute inset-0 border border-ink/0 group-hover:border-ink/70 transition-colors duration-300 pointer-events-none"></div>
                 <div className="absolute inset-0 flex flex-col justify-end p-4">
-                  <h3 className="font-bold text-white group-hover:text-white transition-colors">Monarchy</h3>
+                  <h3 className="label text-ink">Monarchy</h3>
                 </div>
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <div className="w-12 h-12 rounded-full bg-black/70 border border-white flex items-center justify-center shadow-[0_0_15px_rgba(255,255,255,0.5)]">
-                    <Play className="w-6 h-6 text-white fill-white" />
+                  <div className="w-12 h-12 rounded-full bg-black/70 border border-ink flex items-center justify-center">
+                    <Play className="w-6 h-6 text-ink fill-ink" />
                   </div>
                 </div>
               </div>
@@ -183,16 +181,16 @@ export default function VideosPage() {
                   alt="Organic Muesli"
                   width={640}
                   height={360}
-                  className="object-cover h-full w-full transition-all duration-500"
+                  className="object-cover h-full w-full transition-transform duration-700 group-hover:scale-[1.03]"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-100 group-hover:opacity-50 transition-opacity duration-300"></div>
-                <div className="absolute inset-0 border border-white/0 group-hover:border-white/100 transition-all duration-300 group-hover:shadow-[0_0_15px_rgba(255,255,255,0.3)] pointer-events-none"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent"></div>
+                <div className="absolute inset-0 border border-ink/0 group-hover:border-ink/70 transition-colors duration-300 pointer-events-none"></div>
                 <div className="absolute inset-0 flex flex-col justify-end p-4">
-                  <h3 className="font-bold text-white group-hover:text-white transition-colors">Organic Muesli</h3>
+                  <h3 className="label text-ink">Organic Muesli</h3>
                 </div>
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <div className="w-12 h-12 rounded-full bg-black/70 border border-white flex items-center justify-center shadow-[0_0_15px_rgba(255,255,255,0.5)]">
-                    <Play className="w-6 h-6 text-white fill-white" />
+                  <div className="w-12 h-12 rounded-full bg-black/70 border border-ink flex items-center justify-center">
+                    <Play className="w-6 h-6 text-ink fill-ink" />
                   </div>
                 </div>
               </div>
@@ -205,18 +203,18 @@ export default function VideosPage() {
                   alt="Apana"
                   width={640}
                   height={360}
-                  className="object-cover h-full w-full transition-all duration-500"
+                  className="object-cover h-full w-full transition-transform duration-700 group-hover:scale-[1.03]"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-100 group-hover:opacity-50 transition-opacity duration-300"></div>
-                <div className="absolute inset-0 border border-white/0 group-hover:border-white/100 transition-all duration-300 group-hover:shadow-[0_0_15px_rgba(255,255,255,0.3)] pointer-events-none"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent"></div>
+                <div className="absolute inset-0 border border-ink/0 group-hover:border-ink/70 transition-colors duration-300 pointer-events-none"></div>
                 <div className="absolute inset-0 flex flex-col justify-end p-4">
-                  <h3 className="font-bold text-white group-hover:text-white transition-colors">
+                  <h3 className="label text-ink">
                     Apana (Hive Mind)
                   </h3>
                 </div>
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <div className="w-12 h-12 rounded-full bg-black/70 border border-white flex items-center justify-center shadow-[0_0_15px_rgba(255,255,255,0.5)]">
-                    <Play className="w-6 h-6 text-white fill-white" />
+                  <div className="w-12 h-12 rounded-full bg-black/70 border border-ink flex items-center justify-center">
+                    <Play className="w-6 h-6 text-ink fill-ink" />
                   </div>
                 </div>
               </div>
@@ -226,10 +224,7 @@ export default function VideosPage() {
 
         {/* Live */}
         <div className="mb-16" id="live">
-          <h2 className="text-2xl sm:text-2xl md:text-3xl font-semibold mb-6 text-white relative inline-block">
-            <span className="text-white">Live</span>
-            <span className="absolute -bottom-2 left-0 w-full h-px bg-gradient-to-r from-white/50 to-transparent"></span>
-          </h2>
+          <SectionHeading>Live</SectionHeading>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
             <a href="https://www.youtube.com/watch?v=TFIPiJUq244" target="_blank" className="group" rel="noreferrer">
@@ -239,18 +234,18 @@ export default function VideosPage() {
                   alt="Gaisma Empathy 2.0 Live + Interview"
                   width={640}
                   height={360}
-                  className="object-cover h-full w-full transition-all duration-500"
+                  className="object-cover h-full w-full transition-transform duration-700 group-hover:scale-[1.03]"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-100 group-hover:opacity-50 transition-opacity duration-300"></div>
-                <div className="absolute inset-0 border border-white/0 group-hover:border-white/100 transition-all duration-300 group-hover:shadow-[0_0_15px_rgba(255,255,255,0.3)] pointer-events-none"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent"></div>
+                <div className="absolute inset-0 border border-ink/0 group-hover:border-ink/70 transition-colors duration-300 pointer-events-none"></div>
                 <div className="absolute inset-0 flex flex-col justify-end p-4">
-                  <h3 className="font-bold text-white group-hover:text-white transition-colors">
+                  <h3 className="label text-ink">
                     Gaisma Empathy 2.0 Live + Interview
                   </h3>
                 </div>
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <div className="w-12 h-12 rounded-full bg-black/70 border border-white flex items-center justify-center shadow-[0_0_15px_rgba(255,255,255,0.5)]">
-                    <Play className="w-6 h-6 text-white fill-white" />
+                  <div className="w-12 h-12 rounded-full bg-black/70 border border-ink flex items-center justify-center">
+                    <Play className="w-6 h-6 text-ink fill-ink" />
                   </div>
                 </div>
               </div>
@@ -263,18 +258,18 @@ export default function VideosPage() {
                   alt="Synthstrom Festival- Antidote"
                   width={640}
                   height={360}
-                  className="object-cover h-full w-full transition-all duration-500"
+                  className="object-cover h-full w-full transition-transform duration-700 group-hover:scale-[1.03]"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-100 group-hover:opacity-50 transition-opacity duration-300"></div>
-                <div className="absolute inset-0 border border-white/0 group-hover:border-white/100 transition-all duration-300 group-hover:shadow-[0_0_15px_rgba(255,255,255,0.3)] pointer-events-none"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent"></div>
+                <div className="absolute inset-0 border border-ink/0 group-hover:border-ink/70 transition-colors duration-300 pointer-events-none"></div>
                 <div className="absolute inset-0 flex flex-col justify-end p-4">
-                  <h3 className="font-bold text-white group-hover:text-white transition-colors">
+                  <h3 className="label text-ink">
                     Synthstrom Festival- Antidote
                   </h3>
                 </div>
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <div className="w-12 h-12 rounded-full bg-black/70 border border-white flex items-center justify-center shadow-[0_0_15px_rgba(255,255,255,0.5)]">
-                    <Play className="w-6 h-6 text-white fill-white" />
+                  <div className="w-12 h-12 rounded-full bg-black/70 border border-ink flex items-center justify-center">
+                    <Play className="w-6 h-6 text-ink fill-ink" />
                   </div>
                 </div>
               </div>
@@ -284,10 +279,7 @@ export default function VideosPage() {
 
         {/* Radio Live */}
         <div className="mb-16" id="radio-live">
-         <h2 className="text-2xl sm:text-2xl md:text-3xl font-semibold mb-6 text-white relative inline-block">
-            Radio <span className="text-white">Live</span>
-            <span className="absolute -bottom-2 left-0 w-full h-px bg-gradient-to-r from-white/50 to-transparent"></span>
-          </h2>
+         <SectionHeading>Radio Live</SectionHeading>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
             <a href="https://youtu.be/wFM9VDz1308" target="_blank" className="group" rel="noreferrer">
@@ -297,18 +289,18 @@ export default function VideosPage() {
                   alt="Klang Parfüm N°1"
                   width={640}
                   height={360}
-                  className="object-cover h-full w-full transition-all duration-500"
+                  className="object-cover h-full w-full transition-transform duration-700 group-hover:scale-[1.03]"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-100 group-hover:opacity-50 transition-opacity duration-300"></div>
-                <div className="absolute inset-0 border border-white/0 group-hover:border-white/100 transition-all duration-300 group-hover:shadow-[0_0_15px_rgba(255,255,255,0.3)] pointer-events-none"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent"></div>
+                <div className="absolute inset-0 border border-ink/0 group-hover:border-ink/70 transition-colors duration-300 pointer-events-none"></div>
                 <div className="absolute inset-0 flex flex-col justify-end p-4">
-                  <h3 className="font-bold text-white group-hover:text-white transition-colors">
+                  <h3 className="label text-ink">
                     Klang Parfüm N°1
                   </h3>
                 </div>
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <div className="w-12 h-12 rounded-full bg-black/70 border border-white flex items-center justify-center shadow-[0_0_15px_rgba(255,255,255,0.5)]">
-                    <Play className="w-6 h-6 text-white fill-white" />
+                  <div className="w-12 h-12 rounded-full bg-black/70 border border-ink flex items-center justify-center">
+                    <Play className="w-6 h-6 text-ink fill-ink" />
                   </div>
                 </div>
               </div>
@@ -321,18 +313,18 @@ export default function VideosPage() {
                   alt="Klang Parfüm N°2"
                   width={640}
                   height={360}
-                  className="object-cover h-full w-full transition-all duration-500"
+                  className="object-cover h-full w-full transition-transform duration-700 group-hover:scale-[1.03]"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-100 group-hover:opacity-50 transition-opacity duration-300"></div>
-                <div className="absolute inset-0 border border-white/0 group-hover:border-white/100 transition-all duration-300 group-hover:shadow-[0_0_15px_rgba(255,255,255,0.3)] pointer-events-none"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent"></div>
+                <div className="absolute inset-0 border border-ink/0 group-hover:border-ink/70 transition-colors duration-300 pointer-events-none"></div>
                 <div className="absolute inset-0 flex flex-col justify-end p-4">
-                  <h3 className="font-bold text-white group-hover:text-white transition-colors">
+                  <h3 className="label text-ink">
                     Klang Parfüm N°2
                   </h3>
                 </div>
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <div className="w-12 h-12 rounded-full bg-black/70 border border-white flex items-center justify-center shadow-[0_0_15px_rgba(255,255,255,0.5)]">
-                    <Play className="w-6 h-6 text-white fill-white" />
+                  <div className="w-12 h-12 rounded-full bg-black/70 border border-ink flex items-center justify-center">
+                    <Play className="w-6 h-6 text-ink fill-ink" />
                   </div>
                 </div>
               </div>
@@ -345,18 +337,18 @@ export default function VideosPage() {
                   alt="Klang Parfüm N°8"
                   width={640}
                   height={360}
-                  className="object-cover h-full w-full transition-all duration-500"
+                  className="object-cover h-full w-full transition-transform duration-700 group-hover:scale-[1.03]"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-100 group-hover:opacity-50 transition-opacity duration-300"></div>
-                <div className="absolute inset-0 border border-white/0 group-hover:border-white/100 transition-all duration-300 group-hover:shadow-[0_0_15px_rgba(255,255,255,0.3)] pointer-events-none"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent"></div>
+                <div className="absolute inset-0 border border-ink/0 group-hover:border-ink/70 transition-colors duration-300 pointer-events-none"></div>
                 <div className="absolute inset-0 flex flex-col justify-end p-4">
-                  <h3 className="font-bold text-white group-hover:text-white transition-colors">
+                  <h3 className="label text-ink">
                     Klang Parfüm N°8
                   </h3>
                 </div>
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <div className="w-12 h-12 rounded-full bg-black/70 border border-white flex items-center justify-center shadow-[0_0_15px_rgba(255,255,255,0.5)]">
-                    <Play className="w-6 h-6 text-white fill-white" />
+                  <div className="w-12 h-12 rounded-full bg-black/70 border border-ink flex items-center justify-center">
+                    <Play className="w-6 h-6 text-ink fill-ink" />
                   </div>
                 </div>
               </div>

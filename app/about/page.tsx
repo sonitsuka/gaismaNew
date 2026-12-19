@@ -25,7 +25,7 @@ export default function AboutPage() {
       </div>
 
       <div className="container mx-auto px-4 sm:px-6 md:px-8 py-10 md:py-16">
-        <h1 className="text-3xl md:text-6xl font-bold mb-10">
+        <h1 className="display text-[2.75rem] sm:text-6xl md:text-7xl lg:text-8xl text-ink mb-10">
           Alisa Scetinina
         </h1>
 
@@ -83,7 +83,7 @@ export default function AboutPage() {
                 href="https://drive.google.com/file/d/1kIYDlgAiEeDAK7c9NgAUKdYbKuUD8Ire/view"
                 target="_blank"
                 rel="noreferrer"
-                className="inline-block border border-white text-white hover:bg-white/10 px-5 py-3 text-sm uppercase tracking-wider transition-colors"
+                className="label inline-block border border-ink/50 px-6 py-3 text-ink hover:bg-ink hover:text-black transition-colors"
               >
                 View My CV
               </a>

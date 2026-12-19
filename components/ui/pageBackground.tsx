@@ -16,24 +16,25 @@ type PageBackgroundProps = {
   page: Page
 }
 
-// Matches the 4-color-family palette in components/side-navigation.tsx
-const navItems: { page: Page; color: string }[] = [
-  { page: "home", color: "#a2bf69" }, // green (light)
-  { page: "about", color: "#67863c" }, // green (dark)
-  { page: "music", color: "#b890df" }, // purple (light)
-  { page: "compositions", color: "#9155ce" }, // purple (mid)
-  { page: "videos", color: "#6b30a6" }, // purple (dark)
-  { page: "performance", color: "#bb401b" }, // red-orange (dark)
-  { page: "modeling", color: "#e36f2b" }, // red-orange (mid)
-  { page: "curation", color: "#eda65e" }, // orange (light)
-  { page: "press", color: "#2450a8" }, // blue (dark)
-]
+/**
+ * The deck works in two accents, so pages alternate between them instead of
+ * each owning a hue. Warm is the red-orange off the cover and Key Moments;
+ * cool is the navy behind Creative Spectrum.
+ */
+const WASH: Record<Page, string> = {
+  home: "#163247",
+  about: "#3a1208",
+  music: "#163247",
+  compositions: "#3a1208",
+  videos: "#163247",
+  performance: "#3a1208",
+  modeling: "#163247",
+  curation: "#3a1208",
+  press: "#163247",
+}
 
 export default function PageBackground({ page }: PageBackgroundProps) {
-  const index = navItems.findIndex((item) => item.page === page)
-  const prevColor = navItems[index - 1]?.color || "#000000"
-  const keyColor = navItems[index]?.color || "#111111"
-  const nextColor = navItems[index + 1]?.color || "#000000"
+  const wash = WASH[page] ?? "#163247"
 
   return (
     <div className="fixed inset-0 -z-10">
@@ -41,32 +42,18 @@ export default function PageBackground({ page }: PageBackgroundProps) {
       <div
         className="absolute inset-0"
         style={{
-          background: "radial-gradient(circle at center, #0c0c1a 0%, #000 100%)",
+          background: "radial-gradient(circle at center, #0a0c10 0%, #000 100%)",
           filter: "contrast(1.1) saturate(1)",
         }}
       />
 
-      {/* Main key color - subtle center glow */}
+      {/* One cool wash, off the deck's navy. The nine-hue fog that used to sit
+          here fought with the artwork; the deck gets its colour from the
+          photography, not from the page behind it. */}
       <div
-        className="absolute inset-0 blur-[120px] opacity-20"
+        className="absolute inset-0 blur-[140px] opacity-[0.22]"
         style={{
-          background: `radial-gradient(circle at 50% 40%, ${keyColor} 0%, transparent 70%)`,
-        }}
-      />
-
-      {/* Previous color - gentle left fog */}
-      <div
-        className="absolute -left-1/4 top-1/3 w-[80%] h-[80%] blur-[160px] opacity-[0.08]"
-        style={{
-          background: `radial-gradient(circle, ${prevColor} 0%, transparent 70%)`,
-        }}
-      />
-
-      {/* Next color - gentle right fog */}
-      <div
-        className="absolute -right-1/4 top-1/2 w-[80%] h-[80%] blur-[160px] opacity-[0.08]"
-        style={{
-          background: `radial-gradient(circle, ${nextColor} 0%, transparent 70%)`,
+          background: `radial-gradient(circle at 50% 35%, ${wash} 0%, transparent 70%)`,
         }}
       />
 

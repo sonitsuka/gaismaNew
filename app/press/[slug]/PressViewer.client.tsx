@@ -18,7 +18,7 @@ export default function PressViewer({ item }: { item: PressItem }) {
       <div className="container mx-auto px-4 sm:px-6 md:px-8 pt-6">
         <Link
           href="/press"
-          className="inline-flex items-center gap-1 text-sm text-fuchsia-400 hover:text-fuchsia-300 transition-colors"
+          className="label inline-flex items-center gap-2 text-ink/55 hover:text-warm transition-colors"
         >
           <ArrowLeft className="h-4 w-4" />
           Back to Press
@@ -27,25 +27,25 @@ export default function PressViewer({ item }: { item: PressItem }) {
 
       {/* Header */}
       <div className="container mx-auto px-4 sm:px-6 md:px-8 pt-6 pb-8">
-        <div className="flex items-center gap-2 mb-3">
+        <div className="flex items-center gap-2.5 mb-4">
           <span
-            className={`inline-flex items-center px-2 py-0.5 text-[10px] font-bold tracking-widest uppercase border rounded ${badgeColor[item.type]}`}
+            className={`label inline-flex items-center border px-2 py-0.5 text-[0.625rem] ${badgeColor[item.type]}`}
           >
             {badgeLabel[item.type]}
           </span>
 
           {item.media && (
-            <span className="text-xs font-semibold text-fuchsia-300 uppercase tracking-wider">
+            <span className="label text-ink/55">
               {item.media}
             </span>
           )}
         </div>
 
-        <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-2">{item.title}</h1>
-        <p className="text-sm text-fuchsia-500 mb-4">{item.date}</p>
+        <h1 className="display text-3xl sm:text-4xl md:text-5xl text-ink mb-3">{item.title}</h1>
+        <p className="label text-ink/50 mb-5">{item.date}</p>
 
         {item.description && (
-          <p className="text-white/70 text-sm sm:text-base max-w-2xl leading-relaxed border-l-2 border-fuchsia-500/40 pl-4">
+          <p className="text-ink/70 text-sm sm:text-base max-w-2xl leading-relaxed border-l border-warm/70 pl-5">
             {item.description}
           </p>
         )}
@@ -53,7 +53,7 @@ export default function PressViewer({ item }: { item: PressItem }) {
 
       {/* Image viewer */}
       <div className="container mx-auto px-4 sm:px-6 md:px-8 pb-16">
-        <div className="relative bg-gray-950 border border-gray-800 rounded-lg overflow-hidden select-none">
+        <div className="relative bg-black border border-ink/15 overflow-hidden select-none">
           <div className="relative w-full">
             <Image
               key={current}
@@ -98,11 +98,11 @@ export default function PressViewer({ item }: { item: PressItem }) {
                 onClick={() => setCurrent(i)}
                 aria-label={`Page ${i + 1}`}
                 className={`w-2 h-2 rounded-full transition-all ${
-                  i === current ? "bg-fuchsia-500 scale-125" : "bg-gray-600 hover:bg-gray-400"
+                  i === current ? "bg-warm scale-125" : "bg-ink/30 hover:bg-ink/60"
                 }`}
               />
             ))}
-            <span className="text-xs text-gray-500 ml-2">
+            <span className="label text-ink/45 ml-3">
               {current + 1} / {total}
             </span>
           </div>

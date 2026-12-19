@@ -1,6 +1,7 @@
 "use client"
 
 import { useState } from "react"
+import SectionHeading from "@/components/section-heading"
 
 type Show = {
   date: string
@@ -20,19 +21,16 @@ export default function PastShows({ shows }: PastShowsProps) {
 
   return (
     <div>
-      <h2 className="text-3xl font-bold mb-8 text-white relative inline-block">
-        <span className="text-white">Shows</span>
-        <span className="absolute -bottom-2 left-0 w-full h-px bg-gradient-to-r from-white/50 to-transparent"></span>
-      </h2>
+      <SectionHeading>Shows</SectionHeading>
 
-      <ul className="grid gap-3">
+      <ul className="border-b border-ink/15">
         {visibleShows.map((n, i) => (
           <li
             key={i}
-            className="bg-black border border-white/10 hover:border-white/50 transition-all duration-300 flex flex-col sm:flex-row sm:items-start"
+            className="group border-t border-ink/15 py-4 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-0 transition-colors hover:border-ink/40"
           >
-            <p className="text-white text-sm mb-2 sm:mb-0">{n.date}</p>
-            <p className="text-white/90 sm:ml-6">
+            <p className="label text-ink/50 sm:w-48 sm:shrink-0">{n.date}</p>
+            <p className="text-ink/90 text-sm sm:text-base">
               {n.title}
               {n.venue ? ` — ${n.venue}` : ""}
             </p>
@@ -45,7 +43,7 @@ export default function PastShows({ shows }: PastShowsProps) {
           <button
             type="button"
             onClick={() => setShowAll((prev) => !prev)}
-            className="bg-transparent border border-white text-white hover:bg-white/10 px-4 py-2 text-xs uppercase tracking-wider transition-colors"
+            className="label border border-ink/50 px-5 py-2.5 text-ink hover:bg-ink hover:text-black transition-colors"
           >
             {showAll ? "Show less" : "Read more"}
           </button>

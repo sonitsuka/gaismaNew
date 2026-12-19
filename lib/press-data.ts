@@ -95,9 +95,11 @@ export const badgeLabel: Record<PressType, string> = {
 }
 
 export const badgeColor: Record<PressType, string> = {
-  newspaper: "bg-amber-500/20 text-amber-400 border-amber-500/40",
-  magazine: "bg-purple-500/20 text-purple-400 border-purple-500/40",
-  video: "bg-red-500/20 text-red-400 border-red-500/40",
-  interview: "bg-blue-500/20 text-blue-400 border-blue-500/40",
-  online: "bg-gray-500/20 text-gray-400 border-gray-500/40",
+  // The deck works off one warm and one cool accent, so press types are told
+  // apart by wording, not by five competing hues.
+  newspaper: "border-ink/30 text-ink/70",
+  magazine: "border-ink/30 text-ink/70",
+  video: "border-warm/60 text-warm",
+  interview: "border-cool/60 text-cool",
+  online: "border-ink/20 text-ink/50",
 }

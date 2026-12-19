@@ -1,6 +1,7 @@
 "use client"
 
 import { useState } from "react"
+import SectionHeading from "@/components/section-heading"
 
 export type Composition = {
   title: string
@@ -22,7 +23,7 @@ export function CompositionCard({ piece }: { piece: Composition }) {
   )
 
   const className =
-    "group block bg-white/5 border border-white/10 hover:border-white/40 rounded-lg p-5 md:p-6 transition-colors duration-300"
+    "group block border-t border-ink/15 hover:border-ink/40 py-5 transition-colors"
 
   return piece.link ? (
     <a href={piece.link} target="_blank" rel="noreferrer" className={className}>
@@ -49,10 +50,7 @@ export default function CompositionsByYear({ compositions }: { compositions: Com
     <div>
       {visibleYears.map((year) => (
         <div key={year} className="mb-12 md:mb-16 last:mb-0">
-          <h2 className="text-2xl sm:text-3xl font-bold mb-6 text-white relative inline-block">
-            {year}
-            <span className="absolute -bottom-2 left-0 w-full h-px bg-gradient-to-r from-white/50 to-transparent" />
-          </h2>
+          <SectionHeading>{year}</SectionHeading>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
             {dated
               .filter((c) => c.year === year)
@@ -68,7 +66,7 @@ export default function CompositionsByYear({ compositions }: { compositions: Com
           <button
             type="button"
             onClick={() => setExpanded((prev) => !prev)}
-            className="bg-transparent border border-white text-white hover:bg-white/10 px-4 py-2 text-xs uppercase tracking-wider transition-colors"
+            className="label border border-ink/50 px-5 py-2.5 text-ink hover:bg-ink hover:text-black transition-colors"
           >
             {expanded ? "Show fewer years" : `Show earlier years (${hiddenYearsCount})`}
           </button>
@@ -77,10 +75,7 @@ export default function CompositionsByYear({ compositions }: { compositions: Com
 
       {undated.length > 0 && (
         <div>
-          <h2 className="text-2xl sm:text-3xl font-bold mb-6 text-white/70 relative inline-block">
-            More
-            <span className="absolute -bottom-2 left-0 w-full h-px bg-gradient-to-r from-white/30 to-transparent" />
-          </h2>
+          <SectionHeading>More</SectionHeading>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
             {undated.map((piece) => (
               <CompositionCard key={piece.title} piece={piece} />

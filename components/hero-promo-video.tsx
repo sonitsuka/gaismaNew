@@ -18,22 +18,36 @@ export default function VideoHero({
           priority
           className="object-cover"
         />
-        <div className="absolute inset-0 bg-black/20"></div>
+        {/* Scrim: the wordmark sits over a bright sky, so it needs more than
+            the flat 20% wash that was here before to stay legible. */}
+        <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/55 to-black/45 md:via-black/35" />
+        {/* A second wash from the left keeps the copy legible where the
+            photograph is brightest. */}
+        <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/20 to-transparent" />
       </div>
 
-      {/* Title Overlay */}
+      {/* Title Overlay. Was hidden below md, which left phone visitors with a
+          photograph and no words at all; it now stacks instead. */}
       {showTitleOverlay && (
-        <div className="hidden md:block absolute top-1/4 left-8 md:left-16 z-30 max-w-md">
-          <p className="text-lg text-white mb-6 max-w-sm drop-shadow-[0_0_8px_rgba(255,255,255,0.5)]">
-            {description}
-          </p>
+        <div className="absolute inset-x-0 bottom-0 z-30 px-6 pb-10 md:px-16 md:pb-16">
+          <div className="flex items-end justify-between gap-8 border-t border-ink/20 pt-6 md:pt-8">
+            <div className="max-w-3xl">
+              <p className="label text-ink/60 mb-3 md:mb-4">Alisa Scetinina</p>
+              <p className="display text-[3.25rem] leading-[0.88] sm:text-7xl md:text-8xl lg:text-9xl text-ink">
+                Gaisma
+              </p>
+              <p className="mt-5 md:mt-6 max-w-md text-sm md:text-base text-ink/75 leading-relaxed">
+                {description}
+              </p>
 
-          <Link
-            href={buttonLink}
-            className="inline-block bg-transparent backdrop-blur-sm border border-white text-white hover:bg-white/10 px-6 py-3 rounded-sm text-sm uppercase tracking-wider transition-colors shadow-[0_0_15px_rgba(255,255,255,0.3)] hover:shadow-[0_0_20px_rgba(255,255,255,0.5)]"
-          >
-            {buttonText}
-          </Link>
+              <Link
+                href={buttonLink}
+                className="label mt-7 md:mt-8 inline-block border border-ink/70 px-7 py-3 text-ink hover:bg-ink hover:text-black transition-colors"
+              >
+                {buttonText}
+              </Link>
+            </div>
+          </div>
         </div>
       )}
     </div>

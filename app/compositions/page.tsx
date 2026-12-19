@@ -4,6 +4,7 @@ import BandcampEmbed from "@/components/bandcamp-embed"
 import VideoPreviewCard from "@/components/video-preview-card"
 import CompositionsByYear, { type Composition } from "@/components/compositions-by-year"
 import type { Metadata } from "next"
+import SectionHeading from "@/components/section-heading"
 
 // The two Bandcamp releases this page can show. Each one needs `albumId` — the digits
 // after `album=` in the album's "Share / Embed" code on Bandcamp — to show a player.
@@ -64,8 +65,8 @@ export default function CompositionsPage() {
       <div className="relative w-full h-32 sm:h-48 md:h-64 overflow-hidden">
         <div className="absolute inset-0 flex items-center z-30">
           <div className="container mx-auto px-4 md:px-8">
-            <h1 className="text-3xl sm:text-5xl md:text-6xl font-bold text-white">
-              <span className="text-white">Compositions</span>
+            <h1 className="display text-[2.75rem] sm:text-6xl md:text-7xl lg:text-8xl text-ink">
+              Compositions
             </h1>
             <p className="mt-3 max-w-xl text-sm sm:text-base text-white/70">
               Original music written for other artists, theatre pieces, dance and film.
@@ -76,11 +77,8 @@ export default function CompositionsPage() {
 
       <div className="container mx-auto px-4 sm:px-6 md:px-8 py-6 md:py-12">
         {/* Reel — excerpts for anyone weighing up using the music, or commissioning something new */}
-        <div className="mb-16 md:mb-24 bg-white/5 border border-white/10 rounded-lg p-5 md:p-8">
-          <h2 className="text-2xl sm:text-3xl font-bold mb-3 text-white relative inline-block">
-            Music for Your Vision
-            <span className="absolute -bottom-2 left-0 w-full h-px bg-gradient-to-r from-white/50 to-transparent" />
-          </h2>
+        <div className="mb-16 md:mb-24 bg-white/5 border border-white/10 p-5 md:p-8">
+          <SectionHeading>Music for Your Vision</SectionHeading>
           <p className="mt-4 text-sm sm:text-base text-white/70 max-w-2xl">
             I have been composing for choreographers, dancers and events since 2017. The biggest milestone so far is
             Soul Threads (Die Seele am Faden), created with Friedemann Vogel and performed at the Hamburger Staatsoper
@@ -109,7 +107,7 @@ Light - Henry Winter`}
           <div className="mt-6">
             <Link
               href="/contact"
-              className="bg-transparent border border-white text-white hover:bg-white/10 px-4 py-2 text-sm uppercase tracking-wider transition-colors shadow-[0_0_10px_rgba(255,255,255,0.2)] inline-block"
+              className="label border border-ink/50 px-5 py-2.5 text-ink hover:bg-ink hover:text-black transition-colors inline-block"
             >
               Get in Touch
             </Link>

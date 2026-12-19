@@ -140,25 +140,25 @@ export default function SideNavigation() {
   // one colour at two brightnesses. Hue angles, in list order: 68, 144, 251, 291,
   // 8, 22, 42, 220, 175 — closest neighbours are the three warm ones, ~15 degrees.
   const navItems = [
-    { name: "Home", path: "/", color: "#b8c94e", icon: Home }, // lime 68
-    { name: "About", path: "/about", color: "#3f8f5f", icon: User }, // emerald 144
+    { name: "Home", path: "/", color: "#C62702", icon: Home }, // lime 68
+    { name: "About", path: "/about", color: "#C62702", icon: User }, // emerald 144
     // Music opens a submenu rather than navigating: /music and the videos page sit
     // under it, which frees a top-level slot (Videos used to take one of its own).
     {
       name: "Music",
-      color: "#9b8ae6", // periwinkle 251
+      color: "#C62702", // periwinkle 251
       icon: Music,
       children: [
         { name: "Music", path: "/music", icon: Music },
         { name: "Video", path: "/videos", icon: Video },
       ],
     },
-    { name: "Compositions", path: "/compositions", color: "#b547c9", icon: ClefIcon }, // magenta-purple 291
-    { name: "Performance", path: "/performance", color: "#b83a28", icon: CurtainsIcon }, // deep red 8
-    { name: "Modeling", path: "/modeling", color: "#e36f2b", icon: CameraIcon }, // orange 22
-    { name: "Curation", path: "/curation", color: "#e8b84a", icon: Palette }, // warm yellow 42
-    { name: "Press", path: "/press", color: "#2450a8", icon: Newspaper }, // blue 220
-    { name: "Contact", path: "/contact", color: "#66ccc4", icon: Mail }, // teal 175
+    { name: "Compositions", path: "/compositions", color: "#C62702", icon: ClefIcon }, // magenta-purple 291
+    { name: "Performance", path: "/performance", color: "#C62702", icon: CurtainsIcon }, // deep red 8
+    { name: "Modeling", path: "/modeling", color: "#C62702", icon: CameraIcon }, // orange 22
+    { name: "Curation", path: "/curation", color: "#C62702", icon: Palette }, // warm yellow 42
+    { name: "Press", path: "/press", color: "#C62702", icon: Newspaper }, // blue 220
+    { name: "Contact", path: "/contact", color: "#C62702", icon: Mail }, // teal 175
   ]
 
   return (
@@ -215,8 +215,8 @@ export default function SideNavigation() {
                     type="button"
                     onClick={() => setOpenMenu(isOpenMenu ? null : item.name)}
                     aria-expanded={isOpenMenu}
-                    className="w-full flex items-center gap-4 md:justify-center text-white/60 transition-colors px-3 py-2.5 md:p-0 rounded-md hover:bg-white/5 md:hover:bg-transparent"
-                    style={{ color: isActive || isOpenMenu ? item.color : "rgba(255, 255, 255, 0.6)" }}
+                    className="w-full flex items-center gap-4 md:justify-center text-white/60 transition-colors px-3 py-2.5 md:p-0 hover:bg-ink/5 md:hover:bg-transparent"
+                    style={{ color: isActive || isOpenMenu ? item.color : "rgba(237, 237, 237, 0.55)" }}
                   >
                     <span className="shrink-0 flex items-center justify-center">
                       <item.icon size={20} />
@@ -249,7 +249,7 @@ export default function SideNavigation() {
 
                   {isOpenMenu && (
                     <div
-                      className="md:absolute md:left-full md:top-1/2 md:-translate-y-1/2 md:ml-4 md:w-44 md:bg-black/95 md:backdrop-blur-md md:border md:border-white/20 md:rounded-lg md:shadow-xl md:py-2 z-50 mt-1 md:mt-0 pl-10 md:pl-0"
+                      className="md:absolute md:left-full md:top-1/2 md:-translate-y-1/2 md:ml-4 md:w-44 md:bg-black/95 md:backdrop-blur-md md:border md:border-ink/20 md:py-2 z-50 mt-1 md:mt-0 pl-10 md:pl-0"
                     >
                       {item.children.map((child) => (
                         <Link
@@ -259,9 +259,9 @@ export default function SideNavigation() {
                             setOpenMenu(null)
                             setIsOpen(false)
                           }}
-                          className="flex items-center gap-3 px-3 py-2 text-sm rounded-md hover:bg-white/10 transition-colors"
+                          className="label flex items-center gap-3 px-3 py-2 text-ink/70 hover:text-ink hover:bg-ink/10 transition-colors"
                           style={{
-                            color: pathname === child.path ? item.color : "rgba(255,255,255,0.7)",
+                            color: pathname === child.path ? item.color : "rgba(237,237,237,0.7)",
                           }}
                         >
                           <child.icon size={16} className="shrink-0" />
@@ -279,9 +279,9 @@ export default function SideNavigation() {
                 key={item.name}
                 href={item.path!}
                 onClick={() => setIsOpen(false)}
-                className="flex items-center gap-4 md:block text-white/60 transition-colors relative group px-3 py-2.5 md:p-0 rounded-md hover:bg-white/5 md:hover:bg-transparent"
+                className="flex items-center gap-4 md:block text-white/60 transition-colors relative group px-3 py-2.5 md:p-0 hover:bg-ink/5 md:hover:bg-transparent"
                 style={{
-                  color: isActive ? item.color : "rgba(255, 255, 255, 0.6)",
+                  color: isActive ? item.color : "rgba(237, 237, 237, 0.55)",
                 }}
               >
                 <span className="shrink-0 flex items-center justify-center">

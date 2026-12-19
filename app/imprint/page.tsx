@@ -12,29 +12,29 @@ export default function ImprintPage() {
         <div className="container mx-auto px-4 space-y-10">
           {/* English section */}
           <section>
-            <h1 className="text-2xl font-semibold mb-4">Imprint</h1>
+            <h1 className="display text-4xl sm:text-5xl md:text-6xl text-ink mb-8">Imprint</h1>
   
-            <h2 className="text-lg font-semibold mt-4 mb-2">Responsible for this website</h2>
+            <h2 className="label text-ink/70 mt-7 mb-2">Responsible for this website</h2>
             <p>Alisa Scetinina </p>
             <p>Eisenbahnstrasse 22 70372 Stuttgart Germany</p>
 
             <p className="mt-2">E-mail: Alisascetinina@gmail.com</p>
             <p>VAT ID: DE327013395</p>
   
-            <h2 className="text-lg font-semibold mt-6 mb-2">
+            <h2 className="label text-ink/70 mt-7 mb-2">
               Responsible for content under German media law
             </h2>
             <p>Alisa Scetinina </p>
             <p>Eisenbahnstrasse 22 70372 Stuttgart Germany</p>
 
-            <h2 className="text-lg font-semibold mt-6 mb-2">Nature of this website</h2>
+            <h2 className="label text-ink/70 mt-7 mb-2">Nature of this website</h2>
             <p className="text-sm leading-relaxed">
               This website presents the artistic work and projects of [Artist name]. It is intended
               solely as an online portfolio and for contact purposes. No online shop and no direct
               online contracts are concluded via this website.
             </p>
   
-            <h2 className="text-lg font-semibold mt-6 mb-2">Liability for content</h2>
+            <h2 className="label text-ink/70 mt-7 mb-2">Liability for content</h2>
             <p className="text-sm leading-relaxed">
               The contents of this website have been created with the utmost care. However, I cannot
               guarantee the accuracy, completeness or timeliness of the content. As a service provider
@@ -49,7 +49,7 @@ export default function ImprintPage() {
               will remove the relevant content immediately.
             </p>
   
-            <h2 className="text-lg font-semibold mt-6 mb-2">Liability for links</h2>
+            <h2 className="label text-ink/70 mt-7 mb-2">Liability for links</h2>
             <p className="text-sm leading-relaxed">
               This website contains links to external websites of third parties. I have no influence
               on the contents of these external sites. Therefore I cannot accept any liability for
@@ -64,7 +64,7 @@ export default function ImprintPage() {
               remove such links immediately.
             </p>
   
-            <h2 className="text-lg font-semibold mt-6 mb-2">Copyright</h2>
+            <h2 className="label text-ink/70 mt-7 mb-2">Copyright</h2>
             <p className="text-sm leading-relaxed">
               The content and works created by the site operator on these pages are subject to
               copyright law. Duplication, processing, distribution or any form of commercialisation of
@@ -82,7 +82,7 @@ export default function ImprintPage() {
   
           {/* German section */}
           <section>
-            <h2 className="text-2xl font-semibold mb-4">Impressum (Deutsch)</h2>
+            <h2 className="display text-2xl sm:text-3xl text-ink/90 mt-14 mb-5">Impressum (Deutsch)</h2>
   
             <h3 className="text-lg font-semibold mt-2 mb-2">Verantwortlich fuer diese Website</h3>
             <p>Alisa Scetinina </p>

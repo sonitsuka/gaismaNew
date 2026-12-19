@@ -1,4 +1,5 @@
 import Image from "next/image"
+import SectionHeading from "@/components/section-heading"
 
 export default function MediaPage() {
   // Sample data - would come from a CMS in a real implementation
@@ -43,18 +44,18 @@ export default function MediaPage() {
 
   return (
     <div className="container mx-auto px-4 py-12">
-      <h1 className="text-3xl md:text-5xl font-bold mb-8 text-white">
+      <h1 className="display text-[2.75rem] sm:text-6xl md:text-7xl lg:text-8xl text-ink mb-8">
         Media
       </h1>
 
       <div className="space-y-16">
         <section>
-          <h2 className="text-2xl font-bold mb-6">Press</h2>
+          <SectionHeading>Press</SectionHeading>
           <div className="space-y-8">
             {pressItems.map((item) => (
-              <div key={item.id} className="bg-gray-900 rounded-lg p-6">
+              <div key={item.id} className="border border-ink/15 p-6">
                 <h3 className="text-xl font-bold mb-2">{item.title}</h3>
-                <div className="flex justify-between text-sm text-gray-400 mb-4">
+                <div className="flex justify-between text-sm text-ink/50 mb-4">
                   <span>{item.publication}</span>
                   <span>{item.date}</span>
                 </div>
@@ -77,10 +78,10 @@ export default function MediaPage() {
         </section>
 
         <section>
-          <h2 className="text-2xl font-bold mb-6">Photo Gallery</h2>
+          <SectionHeading>Photo Gallery</SectionHeading>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
             {photos.map((photo) => (
-              <div key={photo.id} className="aspect-square overflow-hidden rounded-lg">
+              <div key={photo.id} className="aspect-square overflow-hidden">
                 <Image
                   src={photo.src || "/placeholder.svg"}
                   alt={photo.alt}

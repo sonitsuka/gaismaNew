@@ -17,19 +17,35 @@ module.exports = {
       },
     },
     extend: {
+      fontFamily: {
+        // Headings take the tight grotesque; body stays on Inter.
+        display: ["var(--font-display)", "Helvetica Neue", "Arial", "sans-serif"],
+        sans: ["var(--font-body)", "Helvetica Neue", "Arial", "sans-serif"],
+      },
+      letterSpacing: {
+        display: "-0.035em",
+        label: "0.14em",
+      },
       colors: {
+        // Taken from the artist deck: off-white on black, with the duotone
+        // red-orange and cyan as the only accents.
+        ink: "#EDEDED",
+        // Named warm/cool rather than accent: shadcn already defines `accent`
+        // further down and would win, since it is declared later.
+        warm: "#C62702",
+        cool: "#0086B4",
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
         primary: {
-          DEFAULT: "#a855f7", // Purple-500
-          foreground: "#ffffff",
+          DEFAULT: "#C62702",
+          foreground: "#EDEDED",
         },
         secondary: {
-          DEFAULT: "#ec4899", // Pink-500
-          foreground: "#ffffff",
+          DEFAULT: "#0086B4",
+          foreground: "#EDEDED",
         },
         destructive: {
           DEFAULT: "hsl(var(--destructive))",

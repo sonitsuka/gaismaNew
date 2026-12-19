@@ -11,34 +11,36 @@ type MusicCardProps = {
 }
 
 export default function MusicCard({ title, image, href, alt }: MusicCardProps) {
+  // The caption sits under the sleeve rather than on top of it. Several covers
+  // carry their own title artwork, and a white label over them was competing
+  // with the design and going unreadable on the pale ones.
   const card = (
-      <div className="relative aspect-square bg-black border border-white/10 overflow-hidden">
+    <>
+      <div className="relative aspect-square bg-black overflow-hidden">
         <Image
           src={image}
           alt={alt}
           width={300}
           height={300}
-          className="object-cover h-full w-full transition-all duration-500"
+          className="object-cover h-full w-full transition-transform duration-700 group-hover:scale-[1.03]"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-100 group-hover:opacity-80 transition-opacity duration-300" />
-        <div className="absolute inset-0 border border-white/0 group-hover:border-white/100 transition-all duration-300 group-hover:shadow-[0_0_15px_rgba(255,255,255,0.3)] pointer-events-none" />
-        <div className="absolute inset-0 flex flex-col justify-end px-2 pt-1 pb-2 sm:px-4 sm:pb-4 sm:pt-2">
-          <h3 className="text-[0.9rem] sm:text-base font-normal sm:font-semibold text-white group-hover:text-white/70 transition-colors leading-snug break-normal">
-            {title}
-          </h3>
-        </div>
+        <div className="absolute inset-0 border border-ink/0 group-hover:border-ink/70 transition-colors duration-300 pointer-events-none" />
         {href && (
-          <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-            <div className="w-12 h-12 rounded-full bg-black/70 border border-white flex items-center justify-center shadow-[0_0_15px_rgba(255,255,255,0.5)]">
-              <Play className="w-6 h-6 text-white fill-white" />
+          <div className="absolute inset-0 flex items-center justify-center bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+            <div className="w-12 h-12 rounded-full bg-black/70 border border-ink flex items-center justify-center">
+              <Play className="w-6 h-6 text-ink fill-ink" />
             </div>
           </div>
         )}
       </div>
+      <h3 className="label mt-3 text-ink/85 leading-snug break-normal group-hover:text-ink transition-colors">
+        {title}
+      </h3>
+    </>
   )
 
   return href ? (
-    <a href={href} target="_blank" className="group" rel="noreferrer">
+    <a href={href} target="_blank" className="group block" rel="noreferrer">
       {card}
     </a>
   ) : (

@@ -2,6 +2,7 @@ import PageBackground from "@/components/ui/pageBackground"
 import MasonryGallery, { type GalleryPhoto } from "@/components/masonry-gallery"
 import photos from "@/public/photos/modeling.json"
 import type { Metadata } from "next"
+import SectionHeading from "@/components/section-heading"
 
 // What the photos without a "section" of their own are filed under. They are
 // the bulk of the page, so they come last; named sections lead.
@@ -39,8 +40,8 @@ export default function ModelingPage() {
       <div className="relative w-full h-32 sm:h-48 md:h-64 overflow-hidden">
         <div className="absolute inset-0 flex items-center z-30">
           <div className="container mx-auto px-4 md:px-8">
-            <h1 className="text-3xl sm:text-5xl md:text-6xl font-bold text-white">
-              <span className="text-white">Modeling</span>
+            <h1 className="display text-[2.75rem] sm:text-6xl md:text-7xl lg:text-8xl text-ink">
+              Modeling
             </h1>
             <p className="mt-3 max-w-xl text-sm sm:text-base text-white/70">
               Editorial, runway and campaign work.
@@ -52,10 +53,7 @@ export default function ModelingPage() {
       <div className="container mx-auto px-4 sm:px-6 md:px-8 py-6 md:py-12 space-y-12 md:space-y-16">
         {blocks.map((block) => (
           <section key={block.name} id={block.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}>
-            <h2 className="text-xl sm:text-2xl md:text-3xl font-semibold mb-6 text-white relative inline-block">
-              <span className="text-white">{block.name}</span>
-              <span className="absolute -bottom-2 left-0 w-full h-px bg-gradient-to-r from-white/50 to-transparent"></span>
-            </h2>
+            <SectionHeading>{block.name}</SectionHeading>
             <MasonryGallery photos={block.photos} />
           </section>
         ))}
