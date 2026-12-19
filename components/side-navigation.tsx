@@ -2,7 +2,7 @@
 import { useState, useEffect } from "react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
-import { Home, User, Music, Video, Palette, Newspaper, Mail, Menu, X, ChevronDown } from "lucide-react"
+import { Home, User, Music, Video, Drama, Palette, Newspaper, Mail, Menu, X, ChevronDown } from "lucide-react"
 
 // Stage curtains only — two draped sides, no bottom line and no chairs.
 function CameraIcon({ size = 24 }: { size?: number }) {
@@ -47,28 +47,6 @@ function ClefIcon({ size = 24 }: { size?: number }) {
       <path d="M13.25 2.65v15c0 2.3-1.1 3.7-2.8 3.7-1.3 0-2.1-.9-2.1-1.9" />
       {/* One open sweep from the top into the eye — a second crossing turns to mush at 20px */}
       <path d="M13.25 2.65C9.45 6.05 7.65 9.25 7.65 12.05c0 2.7 2.1 4.6 4.7 4.6 2.3 0 4-1.7 4-3.8 0-2-1.6-3.5-3.6-3.5" />
-    </svg>
-  )
-}
-
-function CurtainsIcon({ size = 24 }: { size?: number }) {
-  return (
-    <svg
-      width={size}
-      height={size}
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    >
-      <path d="M2 10s3-3 3-8" />
-      <path d="M22 10s-3-3-3-8" />
-      <path d="M10 2c0 4.4-3.6 8-8 8" />
-      <path d="M14 2c0 4.4 3.6 8 8 8" />
-      <path d="M2 10s2 2 2 5" />
-      <path d="M22 10s-2 2-2 5" />
     </svg>
   )
 }
@@ -154,7 +132,7 @@ export default function SideNavigation() {
       ],
     },
     { name: "Compositions", path: "/compositions", color: "#C62702", icon: ClefIcon }, // magenta-purple 291
-    { name: "Performance", path: "/performance", color: "#C62702", icon: CurtainsIcon }, // deep red 8
+    { name: "Performance", path: "/performance", color: "#C62702", icon: Drama }, // deep red 8
     { name: "Modeling", path: "/modeling", color: "#C62702", icon: CameraIcon }, // orange 22
     { name: "Curation", path: "/curation", color: "#C62702", icon: Palette }, // warm yellow 42
     { name: "Press", path: "/press", color: "#C62702", icon: Newspaper }, // blue 220
