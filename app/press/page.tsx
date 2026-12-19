@@ -13,9 +13,17 @@ export const metadata: Metadata = {
 
 export default function PressPage() {
   return (
-    <div className="text-ink min-h-screen">
-      <div className="relative w-full h-32 sm:h-48 md:h-64 overflow-hidden">
-        <div className="absolute inset-0" />
+    <div className="relative bg-[url('/bg-press.webp')] bg-cover bg-center bg-no-repeat text-ink min-h-screen">
+      {/* The marbled texture is a bright, busy image and the rows that sit on
+          it are hairline-thin, so it runs under a scrim that is lightest at
+          the top - where only the title sits, and the colour is the point -
+          and deepest behind the list, where the words have to be read. */}
+      <div
+        aria-hidden
+        className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/80 to-black"
+      />
+
+      <div className="relative z-10 w-full h-32 sm:h-48 md:h-64 overflow-hidden">
         <div className="absolute inset-0 flex items-center z-30">
           <div className="container mx-auto px-4 md:px-8">
             <h1 className="display text-[2.75rem] sm:text-6xl md:text-7xl lg:text-8xl text-ink">
@@ -25,7 +33,7 @@ export default function PressPage() {
         </div>
       </div>
 
-      <div className="container mx-auto px-4 sm:px-6 md:px-8 py-6 md:py-12">
+      <div className="relative z-10 container mx-auto px-4 sm:px-6 md:px-8 py-6 md:py-12">
         <div className="border-b border-ink/15">
           {pressItems.map((item, index) => {
             const badge = (
