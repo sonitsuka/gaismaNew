@@ -174,14 +174,16 @@ const ALL_EVENTS = [
   { date: "14.06.2025", title: "Sceti at Saäxtasy Festival", venue: "Saäxtasy Festival", tag: "other" },
 ];
 
-/** The deck, for the band above Latest Releases. Lighter copies than the ones
- *  on /press-kit, since here they are only ever half the width of the page. */
+/** The band shows the three pages that say what GAISMA does - Artist DNA,
+ *  Creative Spectrum, Key Moments - and rests on the last of them. The cover
+ *  and the contact page are left for /press-kit: one repeats the wordmark
+ *  already in the hero above, the other is the end of the document. Lighter
+ *  copies than the ones on /press-kit, since the band is never more than
+ *  half the width of the page. */
 const deckSlides = [
-  { src: "/deck-slide-1-sm.webp", alt: "The GAISMA artist deck: cover, Artist DNA, Creative Spectrum, Key Moments and contact" },
-  { src: "/deck-slide-2-sm.webp", alt: "Artist DNA" },
+  { src: "/deck-slide-2-sm.webp", alt: "Pages from the GAISMA artist deck: Artist DNA, Creative Spectrum and Key Moments" },
   { src: "/deck-slide-3-sm.webp", alt: "Creative Spectrum" },
   { src: "/deck-slide-4-sm.webp", alt: "Key Moments" },
-  { src: "/deck-slide-5-sm.webp", alt: "Contact" },
 ]
 
 export default function Home() {
