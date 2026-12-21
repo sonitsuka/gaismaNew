@@ -86,9 +86,16 @@ export default function BandcampEmbed({
       {/* The loaded player covers this, so the colour here only shows while the
           iframe is still arriving: black, with `colorScheme`, so the slot does
           not flash the browser's white default on a slow connection. */}
+      {/* Bandcamp will not go darker than #303030, so the panel is darkened
+          here instead: brightness alone dulls the track names along with the
+          background, and the contrast term puts them back. Measured on the
+          live player, the background falls from #303030 to #151515.
+          It costs a little legibility on Bandcamp's already-muted track rows,
+          so the filter lifts the moment anyone reaches the player - on hover,
+          and on focus for anyone arriving by keyboard or tapping in. */}
       <div
         style={{ height: height ?? (tracklist ? 472 : 120) }}
-        className="w-full bg-black border border-ink/15 overflow-hidden"
+        className="w-full bg-black border border-ink/15 overflow-hidden transition-[filter] duration-300 [filter:brightness(0.72)_contrast(1.15)] hover:[filter:none] focus-within:[filter:none]"
       >
         <iframe
           src={`${src}/`}
