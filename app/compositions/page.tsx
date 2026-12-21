@@ -20,8 +20,7 @@ const REEL = {
   // so this height holds however many tracks the album grows to.
   tracklist: true,
   height: 470,
-  label:
-    "Compositions I have written over the past years for theatre pieces and choreographers.",
+  label: "Music written for theatre, dance and film.",
   note: "Excerpts from scores written for theatre, dance and film.",
 }
 
