@@ -20,8 +20,8 @@ export type BandcampEmbedProps = {
   title: string
   /** One line of context for the fallback card (ignored once the player is live). */
   note?: string
-  /** Small line above the player. Use it to say what the player holds, since the
-   *  iframe takes a moment to load and an album can otherwise read as one track. */
+  /** A line of prose above the player, saying what the player holds. The iframe
+   *  takes a moment to load, and an album can otherwise read as a single track. */
   label?: string
   /** Show the track list inside the player. Off gives the short artwork-only player. */
   tracklist?: boolean
@@ -78,7 +78,7 @@ export default function BandcampEmbed({
 
   return (
     <div>
-      {label && <p className="mb-2 text-xs uppercase tracking-wider text-white/50">{label}</p>}
+      {label && <p className="mb-3 max-w-xl text-sm text-ink/60 leading-relaxed">{label}</p>}
       {/* The dark wrapper + `colorScheme` keep the player's slot from flashing white
           on a slow load — a bare iframe paints the browser's white default first. */}
       <div
