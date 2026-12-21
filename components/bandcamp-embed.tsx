@@ -61,8 +61,10 @@ export default function BandcampEmbed({
     )
   }
 
-  // `transparent=true` drops Bandcamp's own background so the player sits on the
-  // page's dark backdrop; `linkcol=ffffff` keeps its text readable against it.
+  // `transparent=true` drops Bandcamp's own background so the player sits on
+  // whatever is behind it - which is why the wrapper below has to be solid, not
+  // a tint. `bgcol` is insurance for the case where a player ignores it, and
+  // `linkcol=ffffff` keeps the text readable either way.
   const src = [
     `https://bandcamp.com/EmbeddedPlayer/album=${albumId}`,
     trackId ? `track=${trackId}` : null,
@@ -79,11 +81,13 @@ export default function BandcampEmbed({
   return (
     <div>
       {label && <p className="mb-3 max-w-xl text-sm text-ink/60 leading-relaxed">{label}</p>}
-      {/* The dark wrapper + `colorScheme` keep the player's slot from flashing white
-          on a slow load — a bare iframe paints the browser's white default first. */}
+      {/* Solid black, not a tint: the player is transparent, so anything less
+          lets the page's wash through and the box reads as grey. It also keeps
+          the slot from flashing white on a slow load, since a bare iframe
+          paints the browser's white default first - as does `colorScheme`. */}
       <div
         style={{ height: height ?? (tracklist ? 472 : 120) }}
-        className="w-full bg-black/40 border border-ink/15 overflow-hidden"
+        className="w-full bg-black border border-ink/15 overflow-hidden"
       >
         <iframe
           src={`${src}/`}
