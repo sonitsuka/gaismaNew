@@ -21,7 +21,13 @@ export default function VideoPreviewCard({
   videoId,
   external,
 }: VideoPreviewCardProps) {
-  const externalAttr = external ? { "data-external-video": "" } : {}
+  // Only a video meant to be watched on its own channel leaves the site, and
+  // only that one gets a new tab: without target the overlay takes the click,
+  // and on the rare occasion it cannot - a tap before the page has finished
+  // loading - the visitor goes to YouTube in the tab they already had.
+  const externalAttr = external
+    ? { "data-external-video": "", target: "_blank", rel: "noopener noreferrer" }
+    : {}
   const [isHovering, setIsHovering] = useState(false)
   const videoRef = useRef<HTMLVideoElement>(null)
   const timeoutRef = useRef<NodeJS.Timeout | null>(null)
@@ -74,7 +80,7 @@ export default function VideoPreviewCard({
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
     >
-      <a href={url} target="_blank" rel="noopener noreferrer" className="block group" {...externalAttr}>
+      <a href={url} className="block group" {...externalAttr}>
         <div className="relative aspect-video">
           {/* Thumbnail image (shown when not hovering) */}
           {!isHovering && (
@@ -124,10 +130,14 @@ export default function VideoPreviewCard({
       </a>
 
       <div className="p-4 pt-3">
-        <a href={url} target="_blank" rel="noopener noreferrer" className="group/title" {...externalAttr}>
+        <a href={url} className="group/title" {...externalAttr}>
           <h3 className="label text-ink/85 mb-2 group-hover/title:text-ink transition-colors flex items-center">
             {title}
-            <ExternalLink className="ml-2 h-3 w-3 text-ink/50 shrink-0" />
+            {external ? (
+              <ExternalLink className="ml-2 h-3 w-3 text-ink/50 shrink-0" />
+            ) : (
+              <Play className="ml-2 h-3 w-3 text-ink/50 fill-ink/50 shrink-0" />
+            )}
           </h3>
         </a>
         <div className="text-xs sm:text-sm text-ink/50 whitespace-pre-line leading-relaxed">{credits}</div>

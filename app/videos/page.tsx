@@ -38,7 +38,7 @@ export default function VideosPage() {
           <SectionHeading>Music Video GAISMA</SectionHeading>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <a href="https://www.youtube.com/watch?v=V6izyti8L5o" target="_blank" className="group" rel="noreferrer">
+          <a href="https://www.youtube.com/watch?v=V6izyti8L5o" className="group">
               <div className="relative aspect-video bg-black border border-white/10 overflow-hidden">
                 <Image
                   src="https://img.youtube.com/vi/V6izyti8L5o/0.jpg"
@@ -61,7 +61,7 @@ export default function VideosPage() {
                 </div>
               </div>
             </a>
-          <a href="https://www.youtube.com/watch?v=_nLaTRlHUqw" target="_blank" className="group" rel="noreferrer">
+          <a href="https://www.youtube.com/watch?v=_nLaTRlHUqw" className="group">
               <div className="relative aspect-video bg-black border border-white/10 overflow-hidden">
                 <Image
                   src="https://img.youtube.com/vi/_nLaTRlHUqw/0.jpg"
@@ -84,7 +84,7 @@ export default function VideosPage() {
                 </div>
               </div>
             </a>
-            <a href="https://www.youtube.com/watch?v=4rBHuXb8-WA" target="_blank" className="group" rel="noreferrer">
+            <a href="https://www.youtube.com/watch?v=4rBHuXb8-WA" className="group">
               <div className="relative aspect-video bg-black border border-white/10 overflow-hidden">
                 <Image
                   src="https://img.youtube.com/vi/4rBHuXb8-WA/0.jpg"
@@ -108,7 +108,7 @@ export default function VideosPage() {
               </div>
             </a>
 
-            <a href="https://www.youtube.com/watch?v=Sk9y7KH4ARk" target="_blank" className="group" rel="noreferrer">
+            <a href="https://www.youtube.com/watch?v=Sk9y7KH4ARk" className="group">
               <div className="relative aspect-video bg-black border border-white/10 overflow-hidden">
                 <Image
                   src="https://img.youtube.com/vi/Sk9y7KH4ARk/0.jpg"
@@ -130,7 +130,7 @@ export default function VideosPage() {
               </div>
             </a>
 
-            <a href="https://www.youtube.com/watch?v=OkJS3Njo17g" target="_blank" className="group" rel="noreferrer">
+            <a href="https://www.youtube.com/watch?v=OkJS3Njo17g" className="group">
               <div className="relative aspect-video bg-black border border-white/10 overflow-hidden">
                 <Image
                   src="https://img.youtube.com/vi/OkJS3Njo17g/0.jpg"
@@ -152,7 +152,7 @@ export default function VideosPage() {
               </div>
             </a>
 
-            <a href="https://www.youtube.com/watch?v=wQ8LyXDO7Y4" target="_blank" className="group" rel="noreferrer">
+            <a href="https://www.youtube.com/watch?v=wQ8LyXDO7Y4" className="group">
               <div className="relative aspect-video bg-black border border-white/10 overflow-hidden">
                 <Image
                   src="https://img.youtube.com/vi/wQ8LyXDO7Y4/0.jpg"
@@ -174,7 +174,7 @@ export default function VideosPage() {
               </div>
             </a>
 
-            <a href="https://www.youtube.com/watch?v=JbxhDVcAumA" target="_blank" className="group" rel="noreferrer">
+            <a href="https://www.youtube.com/watch?v=JbxhDVcAumA" className="group">
               <div className="relative aspect-video bg-black border border-white/10 overflow-hidden">
                 <Image
                   src="https://img.youtube.com/vi/JbxhDVcAumA/0.jpg"
@@ -196,7 +196,7 @@ export default function VideosPage() {
               </div>
             </a>
 
-            <a href="https://www.youtube.com/watch?v=hjc1WrK-4gA" target="_blank" className="group" rel="noreferrer">
+            <a href="https://www.youtube.com/watch?v=hjc1WrK-4gA" className="group">
               <div className="relative aspect-video bg-black border border-white/10 overflow-hidden">
                 <Image
                   src="https://img.youtube.com/vi/hjc1WrK-4gA/0.jpg"
@@ -227,7 +227,7 @@ export default function VideosPage() {
           <SectionHeading>Live</SectionHeading>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-            <a href="https://www.youtube.com/watch?v=TFIPiJUq244" target="_blank" className="group" rel="noreferrer">
+            <a href="https://www.youtube.com/watch?v=TFIPiJUq244" className="group">
               <div className="relative aspect-video bg-black border border-white/10 overflow-hidden">
                 <Image
                   src="https://img.youtube.com/vi/TFIPiJUq244/0.jpg"
@@ -251,7 +251,7 @@ export default function VideosPage() {
               </div>
             </a>
 
-            <a href="https://www.youtube.com/watch?v=aRcXE3MpmSI" target="_blank" className="group" rel="noreferrer">
+            <a href="https://www.youtube.com/watch?v=aRcXE3MpmSI" className="group">
               <div className="relative aspect-video bg-black border border-white/10 overflow-hidden">
                 <Image
                   src="https://img.youtube.com/vi/aRcXE3MpmSI/0.jpg"
@@ -282,7 +282,7 @@ export default function VideosPage() {
          <SectionHeading>Radio Live</SectionHeading>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-            <a href="https://youtu.be/wFM9VDz1308" target="_blank" className="group" rel="noreferrer">
+            <a href="https://youtu.be/wFM9VDz1308" className="group">
               <div className="relative aspect-video bg-black border border-white/10 overflow-hidden">
                 <Image
                   src="https://img.youtube.com/vi/wFM9VDz1308/0.jpg"
@@ -306,7 +306,7 @@ export default function VideosPage() {
               </div>
             </a>
 
-            <a href="https://youtu.be/i5lhwu1Jxv0" target="_blank" className="group" rel="noreferrer">
+            <a href="https://youtu.be/i5lhwu1Jxv0" className="group">
               <div className="relative aspect-video bg-black border border-white/10 overflow-hidden">
                 <Image
                   src="https://img.youtube.com/vi/i5lhwu1Jxv0/0.jpg"
@@ -330,7 +330,7 @@ export default function VideosPage() {
               </div>
             </a>
 
-            <a href="https://youtu.be/wBu9EPR__Uc" target="_blank" className="group" rel="noreferrer">
+            <a href="https://youtu.be/wBu9EPR__Uc" className="group">
               <div className="relative aspect-video bg-black border border-white/10 overflow-hidden">
                 <Image
                   src="https://img.youtube.com/vi/wBu9EPR__Uc/0.jpg"

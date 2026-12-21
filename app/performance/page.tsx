@@ -137,7 +137,6 @@ export default function PerformancePage() {
           thumbnail: "https://img.youtube.com/vi/UvA22F5to8k/0.jpg",
           url: "https://www.youtube.com/watch?v=UvA22F5to8k",
           videoId: "UvA22F5to8k",
-          external: true,
           credits: "Music - Levin Goes Lightly\nDirected, Filmed & Edited by Alisa Scetinina",
         },
         {
@@ -145,7 +144,6 @@ export default function PerformancePage() {
           thumbnail: "https://img.youtube.com/vi/X3P31VfGpuc/0.jpg",
           url: "https://www.youtube.com/watch?v=X3P31VfGpuc",
           videoId: "X3P31VfGpuc",
-          external: true,
           credits: "Music - Levin Goes Lightly\nDirected, Filmed & Edited by Alisa Scetinina",
         },
       ],

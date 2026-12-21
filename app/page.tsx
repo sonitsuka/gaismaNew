@@ -400,8 +400,6 @@ export default function Home() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-5 gap-y-8">
             <a
               href="https://www.youtube.com/watch?v=V6izyti8L5o"
-              target="_blank"
-              rel="noreferrer"
               className="group block"
             >
               <div className="relative aspect-video bg-black border border-ink/10 overflow-hidden">
@@ -423,8 +421,6 @@ export default function Home() {
             </a>
             <a
               href="https://www.youtube.com/watch?v=_nLaTRlHUqw"
-              target="_blank"
-              rel="noreferrer"
               className="group block"
             >
               <div className="relative aspect-video bg-black border border-ink/10 overflow-hidden">
@@ -447,8 +443,6 @@ export default function Home() {
             </a>
             <a
               href="https://www.youtube.com/watch?v=4rBHuXb8-WA"
-              target="_blank"
-              rel="noreferrer"
               className="group block"
             >
               <div className="relative aspect-video bg-black border border-ink/10 overflow-hidden">
